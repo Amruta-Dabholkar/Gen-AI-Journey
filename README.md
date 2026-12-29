@@ -121,9 +121,9 @@ Click a phase to expand it.
 
 ## ✅ What I Have Done
 
-| Day | Topics | Notes | Code |
-|:---:|--------|:-----:|:----:|
-| 1 | Generative AI introduction; Python up to functions, lambda, map and filter | [💻 Material](Python.ipynb) |
+| Day | Topics | Material |
+|:---:|--------|:-----:|
+| 1 | Generative AI introduction; Python up to functions, lambda, map and filter | [💻 Notebook ](Python.ipynb) |
 
 ---
 

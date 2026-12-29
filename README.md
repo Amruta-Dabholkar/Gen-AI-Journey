@@ -32,7 +32,7 @@ Click a phase to expand it.
 
 | Module | Topic | Status |
 |:---:|---|:---:|
-| 1 | Getting Started with TuteDude | ⬜ |
+| 1 | Getting Started | ⬜ |
 | 2 | How to Learn from this Course | ⬜ |
 | 3 | Introduction | ✅ |
 

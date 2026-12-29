@@ -123,7 +123,7 @@ Click a phase to expand it.
 
 | Day | Topics | Notes | Code |
 |:---:|--------|:-----:|:----:|
-| 1 | Generative AI introduction; Python up to functions, lambda, map and filter | [📘 Read](Day1.md) | [💻 Notebook](Python.ipynb) |
+| 1 | Generative AI introduction; Python up to functions, lambda, map and filter | [💻 Material](Python.ipynb) |
 
 ---
 
